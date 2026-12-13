@@ -7,7 +7,7 @@ AI P-실무프로젝트(캡스톤디자인) 2026-2학기 · AI 2분반 3조 · �
 
 ![LH 84형 공개 평면도(왼쪽)와 배포 서비스가 만든 3D(오른쪽)](https://raw.githubusercontent.com/wiki/Auto-BIM/autobim-be/images/lh84-input-3d.png)
 
-*LH 84형 공개 평면도를 배포 서비스에 올린 결과. 13.1초, 벽 28 · 문 13 · 창 10.*
+*LH 84형 공개 평면도를 배포 서비스에 올린 결과. 13.1초, 벽 28 · 문 13 · 창 10. 출처: 한국토지주택공사(LH), [LH 공동주택 주력평면 BIM 라이브러리](https://www.lh.or.kr/menu.es?mid=a10402030000) 84형 단위세대평면도(공개 자료).*
 
 ## 핵심 결과
 
@@ -28,7 +28,7 @@ AI P-실무프로젝트(캡스톤디자인) 2026-2학기 · AI 2분반 3조 · �
 | 시연 영상 | https://www.youtube.com/watch?v=l4kCkuHbshQ |
 | 백엔드 (이 저장소) | [Auto-BIM/autobim-be](https://github.com/Auto-BIM/autobim-be) |
 | 프론트엔드 | [Auto-BIM/autobim-fe](https://github.com/Auto-BIM/autobim-fe) |
-| 모델 | Auto-BIM/autobim-model (비공개: AI Hub 데이터로 학습한 가중치를 공개하지 않기 위해) |
+| 모델 | Auto-BIM/autobim-model (비공개: AI Hub 데이터로 학습한 가중치는 이용 조건을 확인하기 전까지 팀 서버에만 둠) |
 
 ## 처음 오셨다면
 
